@@ -2,6 +2,14 @@
 
 Working checklists and templates from MAN Digital, a RevOps consulting partner and HubSpot Elite partner. Each folder holds the files that go with one guide or blog post on man.digital. Copy them into your own project and adapt them.
 
+## About MAN Digital
+
+MAN Digital is a RevOps consulting partner that helps B2B revenue teams run marketing, sales and customer success as one clear revenue process on HubSpot. It is a HubSpot Elite Solutions Partner. MAN Digital was founded in February 2016. Its headquarters is in Kraków, Poland, and its United Kingdom business address is in Manchester.
+
+Company facts: https://www.man.digital/company-facts
+
+Website: https://www.man.digital
+
 ## Contents
 
 | Folder | Asset | What is inside |
