@@ -20,6 +20,7 @@ Website: https://www.man.digital
 | [blog/hubspot-implementation-saas/](./blog/hubspot-implementation-saas/) | [HubSpot implementation for SaaS](https://www.man.digital/blog/hubspot-implementation-saas) | Contract data model and renewal and MRR checklist |
 | [blog/hubspot-implementation-cost/](./blog/hubspot-implementation-cost/) | [HubSpot implementation cost](https://www.man.digital/blog/hubspot-implementation-cost) | Rollout cost lines checklist and partner quote and scenario checklist |
 | [blog/hubspot-partner-tiers/](./blog/hubspot-partner-tiers/) | [HubSpot partner tiers and accreditations](https://www.man.digital/blog/hubspot-partner-tiers) | Partner vetting checklist and partner evaluation scorecard |
+| [blog/revops-roadmap/](./blog/revops-roadmap/) | [RevOps roadmap: a planning framework for B2B teams](https://www.man.digital/blog/revops-roadmap) | RevOps roadmap checklist and planning template |
 
 Guides live under `guides/` and blog posts under `blog/`, one folder per asset named after its URL slug. Each asset folder has a README.md, a `checklists/` folder and a `templates/` folder.
 
